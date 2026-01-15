@@ -1,4 +1,4 @@
-# [Blueprints workshop](https://www.bouwenmetstaal.nl/evenementen/blueprints-workshop)
+https://www.bouwenmetstaal.nl/evenementen/blueprints-workshop
 
 ## Datum
 
