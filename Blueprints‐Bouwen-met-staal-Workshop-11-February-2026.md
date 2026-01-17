@@ -21,7 +21,7 @@ Structural engineers who program in Python.
 
 ## Knowledge Units
 
-Participants receive 1 knowledge point (KE) for the Structural Engineers Register.
+Participants receive 1 knowledge point (KE) for the Constructeurs Register.
 
 ## Content
 
