@@ -43,4 +43,11 @@ Koninklijke BAM Groep
 
 ## Program
 
-<img width="730" height="510" alt="image" src="https://github.com/user-attachments/assets/cfce61a2-d8e4-4e4f-8908-79a24c9a7fc7" />
+| Time   | Activity                                                                 | Speaker(s)                                                                                   |
+|--------|--------------------------------------------------------------------------|----------------------------------------------------------------------------------------------|
+| 14:00  | Reception with coffee/tea                                                |                                                                                              |
+| 14:10  | Introduction                                                             | Rayaan Ajouz (Bouwen met Staal)                                                              |
+| 14:15  | Presentation: <br> - What is Blueprints? <br> - What is the goal of Blueprints? <br> - How is collaboration organized within Blueprints? | Enrique Garcia Mendez (BAM), Sina Zel taat (WSP), Casper van der Krift (Haskoning), Gerjan Dorgelo (Antea group) |
+| 14:45  | **Break**                                                                |                                                                                              |
+| 15:00  | Workshop                                                                 | Enrique Garcia Mendez (BAM), Sina Zel taat (WSP), Casper van der Krift (Haskoning), Gerjan Dorgelo (Antea group) |
+| 17:00  | Closing                                                                  | Rayaan Ajouz (Bouwen met Staal)                                                              |
