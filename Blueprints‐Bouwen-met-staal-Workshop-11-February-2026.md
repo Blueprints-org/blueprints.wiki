@@ -1,5 +1,8 @@
 https://www.bouwenmetstaal.nl/evenementen/blueprints-workshop
 
+## Slides
+[Blueprints BmS 2026-02-11.pdf](https://github.com/user-attachments/files/24689219/Blueprints.BmS.2026-02-11.pdf)
+
 ## Date
 
 Wednesday, 11 February 2026
