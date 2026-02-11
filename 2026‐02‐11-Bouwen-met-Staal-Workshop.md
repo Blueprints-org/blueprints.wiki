@@ -2,7 +2,7 @@ https://www.bouwenmetstaal.nl/evenementen/blueprints-workshop
 
 ## Slides
 
-[Blueprints BmS 2026-02-11 slides.pdf](https://github.com/user-attachments/files/25231910/Blueprints.BmS.2026-02-11.slides.pdf)
+[Blueprints Bouwen met Staal 2026-02-11.pdf](https://github.com/user-attachments/files/25231933/Blueprints.Bouwen.met.Staal.2026-02-11.pdf)
 
 ## Date
 
